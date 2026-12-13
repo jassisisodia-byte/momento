@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logged Out | Momento</title>
+  <meta name="description" content="You have safely logged out of Momento." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+
+    <section class="container">
+      <div class="auth-wrapper" style="text-align:center;">
+        <h1>You have been logged out</h1>
+        <p style="color:var(--text-muted);margin:14px 0 28px;">
+          Your Momento session has ended safely. Your recorded stories and book drafts remain securely saved.
+        </p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+          <a href="login.html" class="btn btn-primary">Log in again</a>
+          <a href="index.html" class="btn btn-secondary">Return to Home</a>
+        </div>
+      </div>
+    </section>
+    <script>
+      localStorage.removeItem("momento_user");
+    </script>
+
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="assets/js/layout.js"></script>
+</body>
+</html>
